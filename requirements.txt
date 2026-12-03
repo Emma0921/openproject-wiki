@@ -1,0 +1,4 @@
+requests==2.34.2
+keyring==25.7.0
+beautifulsoup4==4.15.0
+markdownify==1.2.4

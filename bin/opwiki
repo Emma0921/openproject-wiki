@@ -1,0 +1,6 @@
+#!/bin/sh
+# Git Bash launcher. Add this bin/ folder to PATH (or symlink this file).
+# MSYS_NO_PATHCONV stops Git Bash from rewriting "/projects/..." into "C:/Program Files/Git/projects/...".
+export MSYS_NO_PATHCONV=1
+ROOT="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
+exec "$ROOT/.venv/Scripts/python.exe" "$(cygpath -w "$ROOT/opwiki.py")" "$@"
